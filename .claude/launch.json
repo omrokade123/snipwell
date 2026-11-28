@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "worker",
+      "runtimeExecutable": "C:\\SAAS Applications\\Snipwell-clipper\\apps\\worker\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "snipwell.api:app", "--host", "127.0.0.1", "--port", "8787"],
+      "cwd": "C:\\SAAS Applications\\Snipwell-clipper\\apps\\worker",
+      "port": 8787
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev"],
+      "cwd": "C:\\SAAS Applications\\Snipwell-clipper\\apps\\web",
+      "port": 3000
+    }
+  ]
+}

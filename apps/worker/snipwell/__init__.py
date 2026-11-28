@@ -1,0 +1,1 @@
+"""Snipwell clipping engine."""

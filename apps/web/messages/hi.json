@@ -1,0 +1,332 @@
+{
+  "meta": {
+    "title": "Snipwell — ek lamba video, ready-to-post Shorts mein",
+    "description": "YouTube link daalo ya video upload karo. Snipwell best moments chunta hai, speaker par frame rakhta hai, har word ka caption lagata hai aur Shorts, Reels, TikTok ke liye clips deta hai."
+  },
+  "nav": {
+    "how": "Kaise kaam karta hai",
+    "demo": "Demo clips",
+    "faq": "Sawaal",
+    "videos": "Mere videos",
+    "language": "Bhasha",
+    "login": "Log in",
+    "signup": "Sign up",
+    "home": "Snipwell home",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "title1": "Lamba video daalo.",
+    "title2": "Viral Shorts paao.",
+    "sub": "YouTube, Drive ya Loom link paste karo. Snipwell best moments chunta hai, speaker ko follow karta hai, captions lagata hai aur Shorts, Reels, TikTok ke liye ready clips deta hai.",
+    "explore": "Demo clips dekho",
+    "label": "YouTube ya video link",
+    "placeholder": "YouTube, Drive ya video link paste karo…",
+    "generate": "Clips banao",
+    "working": "Shuru ho raha hai…",
+    "or": "ya",
+    "upload": "Video upload karo",
+    "uploading": "Upload {pct}%",
+    "focusToggle": "Kuch khaas dhoondhna hai?",
+    "focusLabel": "Hum kya dhoondhein?",
+    "focusPlaceholder": "Jaise: pricing ke baare mein har moment",
+    "worksWith": "Kaam karta hai",
+    "sources": [
+      "YouTube",
+      "Google Drive",
+      "Dropbox",
+      "Loom",
+      "Vimeo",
+      "Twitch",
+      "Kick"
+    ],
+    "moreSources": "+ direct video links",
+    "fine": "Editing skill ki zaroorat nahi · Captions apne aap · English aur Hinglish",
+    "hint": "MP4, MOV, WebM ya MKV, 4 GB tak. Link public ya unlisted hona chahiye.",
+    "errors": {
+      "invalidUrl": "Yeh link nahi lag raha. Poora address paste karo, https:// se shuru hone waala.",
+      "unsupported": "Yeh file type support nahi hota. MP4, MOV, WebM ya MKV try karo.",
+      "tooLarge": "Yeh file 4 GB se badi hai.",
+      "failed": "Kaam shuru nahi ho paaya: {reason}",
+      "workerDown": "Clipping engine chal nahi raha. Use start karke dobara try karo."
+    }
+  },
+  "gallery": {
+    "title": "Snipwell ka kamaal dekho",
+    "sub": "Asli videos, apne aap clip aur caption kiye hue. Har ek sirf ek link se bana.",
+    "meta": "{lang} · {n, plural, one {# clip} other {# clips}}",
+    "emptyTitle": "Aapke videos yahan dikhenge",
+    "emptyBody": "Upar link paste karo. Kaam poora hote hi video aur uski clips is gallery mein aa jaayengi.",
+    "viewAll": "Mere saare videos dekho",
+    "clips": "{n, plural, one {# clip} other {# clips}}"
+  },
+  "features": {
+    "title": "Clip ke liye sab kuch, ek jagah",
+    "sub": "Moment dhoondhne se lekar upload hone waali file tak. Na timeline, na editing app.",
+    "detect": {
+      "title": "AI moment detection",
+      "body": "Har word padhta hai aur woh moments chunta hai jo akele bhi poore lagte hain."
+    },
+    "score": {
+      "title": "Strength ke hisaab se ranking",
+      "body": "Har clip ko score aur ek line ki wajah milti hai, taaki best pehle dekho."
+    },
+    "captions": {
+      "title": "Har word ka caption",
+      "body": "Bold captions, har word ke time par, video mein burn kiye hue taaki har platform par dikhein."
+    },
+    "frame": {
+      "title": "Speaker ko follow karta frame",
+      "body": "Jo bol raha hai, frame usi par. Do log? Switch karta hai ya dono ko upar-neeche dikhata hai."
+    },
+    "hook": {
+      "title": "Hook titles",
+      "body": "Har clip par do line ka title, jo sach mein bola gaya usi se likha hua."
+    },
+    "hinglish": {
+      "title": "English aur Hinglish",
+      "body": "Hindi mein bolo, captions Roman letters mein aayenge, jaise log type karte hain."
+    },
+    "scoreLabel": "Score",
+    "pickedLabel": "Chune gaye moments",
+    "speaking": "Bol rahe hain",
+    "split": "Do speaker"
+  },
+  "steps": {
+    "eyebrow": "Teen steps",
+    "title": "Ek link se poore hafte ke Shorts",
+    "items": [
+      {
+        "title": "Link paste karo ya upload karo",
+        "body": "Podcast, interview, class ya stream, 4 ghante tak lamba."
+      },
+      {
+        "title": "Snipwell moments dhoondhta hai",
+        "body": "Har word sunta hai, sabse strong moments chunta hai aur captions ke saath 9:16 mein kaat deta hai."
+      },
+      {
+        "title": "Download karo aur post karo",
+        "body": "Har clip dekho, best rakho aur Shorts, Reels ya TikTok par daalo."
+      }
+    ],
+    "cta": "Apne video ke saath try karo"
+  },
+  "faq": {
+    "title": "Aksar pooche jaane waale sawaal",
+    "items": [
+      {
+        "q": "Kaun se links chalte hain?",
+        "a": "YouTube, Google Drive, Dropbox, Loom, Vimeo, Twitch, Kick aur direct video links. Video public ya unlisted hona chahiye; private ho to file upload karo."
+      },
+      {
+        "q": "Kya main file upload kar sakta hoon?",
+        "a": "Haan. MP4, MOV, WebM ya MKV, 4 GB tak."
+      },
+      {
+        "q": "Kitni clips milengi?",
+        "a": "Jitna bola gaya, us par depend karta hai. Har kuch minute ki baat par lagbhag ek clip, lambe episode se 25 tak. Kamzor moments chhod diye jaate hain."
+      },
+      {
+        "q": "Har clip kitni lambi hoti hai?",
+        "a": "Zyaadatar 20 se 75 second. Har clip wahan shuru hoti hai jahan baat shuru hoti hai, aur baat poori hote hi khatam."
+      },
+      {
+        "q": "Kaun si bhashayein chalti hain?",
+        "a": "English aur Hinglish. Hindi mein bologe to captions aur titles Roman letters mein aayenge."
+      },
+      {
+        "q": "Kya main bata sakta hoon kya dhoondhna hai?",
+        "a": "Haan. Link box ke neeche “Kuch khaas dhoondhna hai?” chuno aur likho, jaise pricing ke baare mein har moment."
+      }
+    ]
+  },
+  "close": {
+    "title": "Har video se zyaada pao",
+    "sub": "Link paste karo. Pehli clips kuch hi minute mein."
+  },
+  "job": {
+    "back": "Mere videos par wapas",
+    "stages": {
+      "queued": "Shuru hone ka intezaar",
+      "downloading": "Video la rahe hain",
+      "transcribing": "Har word sun rahe hain",
+      "picking": "Best moments chun rahe hain",
+      "rendering": "Clips kaat rahe hain aur captions laga rahe hain",
+      "done": "Saari clips ready",
+      "failed": "Kuch gadbad ho gayi"
+    },
+    "summary": "{len} ke video se {n, plural, one {# clip} other {# clips}}",
+    "topScore": "top score {score}",
+    "more": "Doosra video clip karo",
+    "progress": "{pct}% poora",
+    "clipsCount": "{total} mein se {done} clips ready",
+    "noneYet": "Har clip ready hote hi yahan dikhegi.",
+    "language": "{lang}",
+    "seconds": "{s}s",
+    "transcript": "Transcript",
+    "why": "Yeh clip kyun",
+    "download": "Download",
+    "close": "Band karo",
+    "prev": "Pichhli clip",
+    "next": "Agli clip",
+    "clipOf": "{total} mein se clip {n}",
+    "notFound": "Yeh video nahi mila.",
+    "retry": "Doosra video try karo",
+    "layouts": {
+      "crop": "Speaker par frame",
+      "split": "Do log",
+      "screen": "Screen aur chehra",
+      "fit": "Poora frame"
+    }
+  },
+  "library": {
+    "title": "Mere videos",
+    "empty": "Abhi koi video nahi.",
+    "start": "Pehli clips banao",
+    "clips": "{n, plural, =0 {Koi clip nahi} one {# clip} other {# clips}}"
+  },
+  "auth": {
+    "notConfigured": "Sign in abhi chalu nahi hai. .env.local mein Clerk keys daalo."
+  },
+  "footer": {
+    "tagline": "Lamba video daalo. Shorts paao.",
+    "product": "Product",
+    "company": "Company",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "photo": "Hero photo: Bureau of Land Management, Utah (public domain).",
+    "rights": "© 2026 Snipwell"
+  },
+  "pricing": {
+    "title": "Seedhe plans, kabhi bhi cancel karo",
+    "sub": "Clipping shuru karne ke liye plan chuno. Payment Dodo Payments se secure hota hai.",
+    "choose": "{name} chuno",
+    "current": "Aapka plan",
+    "manage": "Billing manage karo",
+    "per": {
+      "Day": "din",
+      "Week": "hafta",
+      "Month": "mahina",
+      "Year": "saal"
+    },
+    "every": "/ {interval}",
+    "everyN": "har {n} {interval}",
+    "notConfigured": "Dodo Payments connect hote hi plans yahan dikhenge.",
+    "none": "Abhi koi plan nahi. Dodo Payments dashboard mein subscription product banao.",
+    "signin": "Subscribe karne ke liye sign up karo",
+    "error": "Checkout shuru nahi ho paaya: {reason}",
+    "active": "Active",
+    "needsAction": "Aapke plan par dhyaan do: {status}. Clipping jaari rakhne ke liye payment method update karo."
+  },
+  "billing": {
+    "waiting": "Aapka payment confirm ho raha hai…",
+    "waitingBody": "Aam taur par kuch second lagte hain.",
+    "done": "Sab ready hai",
+    "doneBody": "Aapka plan active hai. Link paste karo aur pehli clips banao.",
+    "start": "Clips banao",
+    "slow": "Abhi bhi confirmation ka intezaar. Payment ho gaya ho to ek minute baad page refresh karo."
+  },
+  "gate": {
+    "signin": "Clips banane ke liye sign up ya log in karo.",
+    "plan": "Clips banane ke liye plan chuno."
+  },
+  "dash": {
+    "workspace": "{name} ka workspace",
+    "owner": "Owner",
+    "home": "Home",
+    "library": "Library",
+    "allClips": "Saare videos",
+    "favorites": "Favorites",
+    "tools": "Tools",
+    "brand": "Brand templates",
+    "scheduler": "Social scheduler",
+    "apiKeys": "API keys",
+    "settings": "Settings",
+    "help": "Madad",
+    "soon": "Jald",
+    "crumbHome": "Dashboard",
+    "hey": "Hey, {name}",
+    "noVideo": "Video ready nahi hai?",
+    "trySample": "Demo video try karo",
+    "getClips": "1 click mein clips pao",
+    "demoTitle": "Demo videos",
+    "demoTry": "Try karo",
+    "demoSub": "Asli videos aur AI ki chuni clips dekho. Kholo aur clips aur transcript dekho.",
+    "recent": "Aapke recent videos",
+    "viewAll": "Sab dekho",
+    "free": "Free",
+    "collapse": "Sidebar band/khol"
+  },
+  "configure": {
+    "crumb": "Configure",
+    "back": "Wapas",
+    "source": "YouTube ya video link",
+    "clipType": "Clip type",
+    "clipTypeSub": "Kis tarah ki clips chahiye",
+    "templates": "Templates",
+    "custom": "Custom",
+    "customPlaceholder": "Batao kaunse moments chahiye, jaise jab bhi pricing ki baat ho",
+    "modes": {
+      "viral": [
+        "Viral clips",
+        "Sabse strong moments"
+      ],
+      "topic": [
+        "Topics",
+        "Har topic ki ek clip"
+      ],
+      "phrases": [
+        "Quotable lines",
+        "Chhoti yaad rehne waali lines"
+      ],
+      "jokes": [
+        "Funny moments",
+        "Jokes aur masti"
+      ],
+      "product": [
+        "Product moments",
+        "Demo, features aur results"
+      ]
+    },
+    "captions": "Captions",
+    "captionsSub": "Har word ke captions aur unka style",
+    "styles": {
+      "ink": "Classic",
+      "glow": "Cyan glow",
+      "fire": "Red",
+      "toxic": "Toxic green",
+      "clean": "Clean"
+    },
+    "hook": "Auto hook",
+    "hookSub": "Shuru ke kuch second upar 2 line ka hook",
+    "reframe": "Smart reframing",
+    "reframeSub": "9:16 mein speaker ko follow kare. Off par poora frame blur ke upar",
+    "duration": "Clip ki lambai",
+    "durations": {
+      "auto": "Auto",
+      "0-30": "0-30s",
+      "30-60": "30-60s",
+      "60-120": "1-2 min",
+      "120-180": "2-3 min"
+    },
+    "aspect": "Aspect ratio",
+    "aspectValue": "9:16 vertical",
+    "language": "Boli gayi bhasha",
+    "languages": {
+      "auto": "Apne aap pehchano",
+      "en": "English",
+      "hi": "Hinglish"
+    },
+    "timeframe": "Processing timeframe",
+    "timeframeSub": "Video ka sirf yeh hissa clip karo",
+    "from": "Shuru",
+    "to": "Khatam",
+    "processing": "{total} mein se {len} process hoga",
+    "soon": "Jald",
+    "splitScreen": "Split screen backgrounds",
+    "music": "AI music",
+    "getClips": "Clips banao",
+    "loading": "Video padh rahe hain…",
+    "probeFailed": "Yeh link nahi padh paaye: {reason}"
+  }
+}

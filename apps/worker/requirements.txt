@@ -1,0 +1,10 @@
+faster-whisper
+opencv-python-headless
+mediapipe
+numpy
+yt-dlp
+httpx
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic

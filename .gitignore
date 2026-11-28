@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# worker output and large media
+apps/worker/data/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.flac
+
+# node
+node_modules/
+.next/
+.open-next/
+.wrangler/
+.vercel/
+
+# os / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

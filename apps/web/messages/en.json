@@ -1,0 +1,332 @@
+{
+  "meta": {
+    "title": "Snipwell — turn one long video into ready-to-post Shorts",
+    "description": "Paste a YouTube link or upload a video. Snipwell finds the best moments, frames the speaker, adds word-by-word captions and hands you clips for Shorts, Reels and TikTok."
+  },
+  "nav": {
+    "how": "How it works",
+    "demo": "Demo clips",
+    "faq": "FAQ",
+    "videos": "My videos",
+    "language": "Language",
+    "login": "Log in",
+    "signup": "Sign up",
+    "home": "Snipwell home",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "title1": "Long videos in.",
+    "title2": "Scroll-stopping Shorts out.",
+    "sub": "Paste a YouTube, Drive or Loom link and Snipwell picks the best moments, follows the speaker, adds captions and hands you clips ready for Shorts, Reels and TikTok.",
+    "explore": "See demo clips",
+    "label": "YouTube or video link",
+    "placeholder": "Paste a YouTube, Drive or video link…",
+    "generate": "Generate clips",
+    "working": "Starting…",
+    "or": "or",
+    "upload": "Upload video",
+    "uploading": "Uploading {pct}%",
+    "focusToggle": "Look for something specific",
+    "focusLabel": "What should we look for?",
+    "focusPlaceholder": "For example: every moment about pricing",
+    "worksWith": "Works with",
+    "sources": [
+      "YouTube",
+      "Google Drive",
+      "Dropbox",
+      "Loom",
+      "Vimeo",
+      "Twitch",
+      "Kick"
+    ],
+    "moreSources": "+ direct video links",
+    "fine": "No editing skills needed · Captions added automatically · English and Hinglish",
+    "hint": "MP4, MOV, WebM or MKV up to 4 GB. Links must be public or unlisted.",
+    "errors": {
+      "invalidUrl": "That doesn't look like a link. Paste the full address, starting with https://",
+      "unsupported": "That file type isn't supported. Try MP4, MOV, WebM or MKV.",
+      "tooLarge": "That file is over 4 GB.",
+      "failed": "Couldn't start the job: {reason}",
+      "workerDown": "The clipping engine isn't running. Start it and try again."
+    }
+  },
+  "gallery": {
+    "title": "See Snipwell in action",
+    "sub": "Real videos, clipped and captioned automatically. Every one of these came from a single link.",
+    "meta": "{lang} · {n, plural, one {# clip} other {# clips}}",
+    "emptyTitle": "Your videos will show up here",
+    "emptyBody": "Paste a link above. When it's done, the video and its clips appear in this gallery.",
+    "viewAll": "View all my videos",
+    "clips": "{n, plural, one {# clip} other {# clips}}"
+  },
+  "features": {
+    "title": "Everything a clip needs, built in",
+    "sub": "From finding the moment to the file you upload. No timeline, no editing app.",
+    "detect": {
+      "title": "AI moment detection",
+      "body": "Reads every word and picks the moments that stand on their own, with a clear start and a payoff."
+    },
+    "score": {
+      "title": "Ranked by strength",
+      "body": "Each clip gets a score and a one-line reason, so you watch the best ones first."
+    },
+    "captions": {
+      "title": "Word-by-word captions",
+      "body": "Bold captions timed to each word, burned in so they show on every platform."
+    },
+    "frame": {
+      "title": "Speaker-tracked framing",
+      "body": "Follows whoever is talking. Two people? It switches, or stacks you both."
+    },
+    "hook": {
+      "title": "Hook titles",
+      "body": "A two-line title on every clip, written from what was actually said."
+    },
+    "hinglish": {
+      "title": "English and Hinglish",
+      "body": "Speak Hindi and captions come out in Roman letters, the way people type."
+    },
+    "scoreLabel": "Score",
+    "pickedLabel": "Picked moments",
+    "speaking": "Speaking",
+    "split": "Two speakers"
+  },
+  "steps": {
+    "eyebrow": "Three steps",
+    "title": "From one link to a week of Shorts",
+    "items": [
+      {
+        "title": "Paste a link or upload",
+        "body": "A podcast, interview, class or stream, up to 4 hours long."
+      },
+      {
+        "title": "Snipwell finds the moments",
+        "body": "It listens to every word, picks the strongest moments and cuts them to 9:16 with captions."
+      },
+      {
+        "title": "Download and post",
+        "body": "Watch each clip, keep the best and post to Shorts, Reels or TikTok."
+      }
+    ],
+    "cta": "Try it with your video"
+  },
+  "faq": {
+    "title": "Common questions",
+    "items": [
+      {
+        "q": "Which links work?",
+        "a": "YouTube, Google Drive, Dropbox, Loom, Vimeo, Twitch, Kick and direct video links. The video has to be public or unlisted; for anything private, upload the file."
+      },
+      {
+        "q": "Can I upload a file instead?",
+        "a": "Yes. MP4, MOV, WebM or MKV, up to 4 GB."
+      },
+      {
+        "q": "How many clips will I get?",
+        "a": "It depends on how much is said. Roughly one clip for every few minutes of talk, up to 25 from a long episode. Weak moments are left out."
+      },
+      {
+        "q": "How long is each clip?",
+        "a": "Mostly 20 to 75 seconds. Each one starts where a thought starts and ends right after it lands."
+      },
+      {
+        "q": "Which languages are supported?",
+        "a": "English and Hinglish. If you speak Hindi, captions and titles come out in Roman letters."
+      },
+      {
+        "q": "Can I tell it what to look for?",
+        "a": "Yes. Under the link box, choose “Look for something specific” and describe it, for example every moment about pricing."
+      }
+    ]
+  },
+  "close": {
+    "title": "Get more from every video",
+    "sub": "Paste a link. Your first clips arrive in minutes."
+  },
+  "job": {
+    "back": "Back to my videos",
+    "stages": {
+      "queued": "Waiting to start",
+      "downloading": "Fetching the video",
+      "transcribing": "Listening to every word",
+      "picking": "Picking the best moments",
+      "rendering": "Cutting and captioning clips",
+      "done": "All clips ready",
+      "failed": "Something went wrong"
+    },
+    "summary": "{n, plural, one {# clip} other {# clips}} from a {len} video",
+    "topScore": "top score {score}",
+    "more": "Clip another video",
+    "progress": "{pct}% done",
+    "clipsCount": "{done} of {total} clips ready",
+    "noneYet": "Clips appear here as each one finishes.",
+    "language": "{lang}",
+    "seconds": "{s}s",
+    "transcript": "Transcript",
+    "why": "Why this clip",
+    "download": "Download",
+    "close": "Close",
+    "prev": "Previous clip",
+    "next": "Next clip",
+    "clipOf": "Clip {n} of {total}",
+    "notFound": "We couldn't find that video.",
+    "retry": "Try another video",
+    "layouts": {
+      "crop": "Speaker framing",
+      "split": "Two speakers",
+      "screen": "Screen and face",
+      "fit": "Full frame"
+    }
+  },
+  "library": {
+    "title": "My videos",
+    "empty": "No videos yet.",
+    "start": "Generate your first clips",
+    "clips": "{n, plural, =0 {No clips} one {# clip} other {# clips}}"
+  },
+  "auth": {
+    "notConfigured": "Sign-in isn't switched on yet. Add your Clerk keys to .env.local."
+  },
+  "footer": {
+    "tagline": "Long videos in. Shorts out.",
+    "product": "Product",
+    "company": "Company",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "photo": "Hero photo: Bureau of Land Management, Utah (public domain).",
+    "rights": "© 2026 Snipwell"
+  },
+  "pricing": {
+    "title": "Simple plans, cancel any time",
+    "sub": "Pick a plan to start clipping. Billing is handled securely by Dodo Payments.",
+    "choose": "Choose {name}",
+    "current": "Your plan",
+    "manage": "Manage billing",
+    "per": {
+      "Day": "day",
+      "Week": "week",
+      "Month": "month",
+      "Year": "year"
+    },
+    "every": "/ {interval}",
+    "everyN": "every {n} {interval}s",
+    "notConfigured": "Plans will appear here once Dodo Payments is connected.",
+    "none": "No plans yet. Create a subscription product in your Dodo Payments dashboard.",
+    "signin": "Sign up to subscribe",
+    "error": "Couldn't start checkout: {reason}",
+    "active": "Active",
+    "needsAction": "Your plan needs attention: {status}. Update your payment method to keep clipping."
+  },
+  "billing": {
+    "waiting": "Confirming your payment…",
+    "waitingBody": "This usually takes a few seconds.",
+    "done": "You're all set",
+    "doneBody": "Your plan is active. Paste a link and make your first clips.",
+    "start": "Generate clips",
+    "slow": "Still waiting for confirmation. If your payment went through, refresh this page in a minute."
+  },
+  "gate": {
+    "signin": "Sign up or log in to generate clips.",
+    "plan": "Choose a plan to generate clips."
+  },
+  "dash": {
+    "workspace": "{name}'s workspace",
+    "owner": "Owner",
+    "home": "Home",
+    "library": "Library",
+    "allClips": "All videos",
+    "favorites": "Favorites",
+    "tools": "Tools",
+    "brand": "Brand templates",
+    "scheduler": "Social scheduler",
+    "apiKeys": "API keys",
+    "settings": "Settings",
+    "help": "Get help",
+    "soon": "Soon",
+    "crumbHome": "Dashboard",
+    "hey": "Hey, {name}",
+    "noVideo": "Don't have a video ready?",
+    "trySample": "Try a demo video",
+    "getClips": "Get clips in 1 click",
+    "demoTitle": "Demo videos",
+    "demoTry": "Try it",
+    "demoSub": "Explore real videos with AI-picked clips. Open one to see the clips and transcript.",
+    "recent": "Your recent videos",
+    "viewAll": "View all",
+    "free": "Free",
+    "collapse": "Toggle sidebar"
+  },
+  "configure": {
+    "crumb": "Configure",
+    "back": "Back",
+    "source": "YouTube or video link",
+    "clipType": "Clip type",
+    "clipTypeSub": "Choose what kind of clips to make",
+    "templates": "Templates",
+    "custom": "Custom",
+    "customPlaceholder": "Describe the moments you want, e.g. every time they talk about pricing",
+    "modes": {
+      "viral": [
+        "Viral clips",
+        "The strongest standalone moments"
+      ],
+      "topic": [
+        "Topics",
+        "One clip per topic discussed"
+      ],
+      "phrases": [
+        "Quotable lines",
+        "Short memorable lines"
+      ],
+      "jokes": [
+        "Funny moments",
+        "Jokes and banter, setup to punchline"
+      ],
+      "product": [
+        "Product moments",
+        "Demos, features and results"
+      ]
+    },
+    "captions": "Captions",
+    "captionsSub": "Word-by-word captions and their style",
+    "styles": {
+      "ink": "Classic",
+      "glow": "Cyan glow",
+      "fire": "Red",
+      "toxic": "Toxic green",
+      "clean": "Clean"
+    },
+    "hook": "Auto hook",
+    "hookSub": "A 2-line hook title at the top for the first seconds",
+    "reframe": "Smart reframing",
+    "reframeSub": "Follow the speaker in 9:16. Off shows the full frame over a blur",
+    "duration": "Clip length",
+    "durations": {
+      "auto": "Auto",
+      "0-30": "0-30s",
+      "30-60": "30-60s",
+      "60-120": "1-2 min",
+      "120-180": "2-3 min"
+    },
+    "aspect": "Aspect ratio",
+    "aspectValue": "9:16 vertical",
+    "language": "Spoken language",
+    "languages": {
+      "auto": "Detect automatically",
+      "en": "English",
+      "hi": "Hinglish"
+    },
+    "timeframe": "Processing timeframe",
+    "timeframeSub": "Only clip this part of the video",
+    "from": "Start",
+    "to": "End",
+    "processing": "Processing {len} of {total}",
+    "soon": "Soon",
+    "splitScreen": "Split screen backgrounds",
+    "music": "AI music",
+    "getClips": "Get clips",
+    "loading": "Reading the video…",
+    "probeFailed": "We couldn't read that link: {reason}"
+  }
+}
